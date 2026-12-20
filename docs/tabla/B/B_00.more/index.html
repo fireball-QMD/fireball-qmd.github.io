@@ -1,43 +1,43 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-<title>B GGA WL Bs200400p050400d000400Id150075000</title>
+<title>B LDA Mulliken dipole Bs200400p070400d000400Id100050000</title>
 </head>
 <body>
 
 <h2>B</h2>
-<p><b> Functional :</b> GGA X Becke C Lee/Yang/Parr</p>
+<p><b> Functional :</b> LDA Ceperley/Alder Perdew/Zunger (1980)</p>
 <p> <b> Projection : </b>Mulliken dipole</p>
 
-   
-
-<p> Calculation the <b> bulk modulus</b> obtained by fitting to the Murnaghan equation.
-The energy is plotted relative to the minimum energy for each case,<b>  -74.48 eV/atom </b> in Fireball and <b>  -84.5408 eV/atom </b>  for Quantum espresso using the pseudopotentials <a href="https://www.quantum-espresso.org/pseudopotentials"> B.pbe-n-rrkjus_psl.1.0.0.UPF </a>. 
-a<sub>0</sub> and B<sub>0</sub> are the equilibrium lattice constant and bulk modulus obtained by fitting to the Murnaghan equation of state. 
+<p> Calculation the <b> bulk modulus</b> obtained by fitting to the Birch&ndash;Murnaghan equation.
+The energy is plotted relative to the minimum energy for each case,<b> -74.860 eV/atom </b> in Fireball and <b> -84.541 eV/atom </b> for Quantum espresso using the pseudopotentials <a href="https://www.quantum-espresso.org/pseudopotentials"> B.pbe-n-rrkjus_psl.1.0.0.UPF </a>.
+a<sub>0</sub> and B<sub>0</sub> are the equilibrium lattice constant and bulk modulus obtained by fitting to the Birch&ndash;Murnaghan equation of state.
 </p>
-<img src="bulk.png" alt="bulk.png"> 
+<img src="bulk.png" alt="bulk.png">
 <p>
-     
-
-Calculation the band dispersion for the <b> fcc </b> structure with the lattice constant of 4.5 &#8491; 
+Calculation the band dispersion for the <b> fcc </b> structure with the lattice constant of 2.871 &#8491;
 </p>
 
 <table style="width:100%">
   <tr>
-    <th><p><a href=ek_Bs200400p050400d000400Id150075000.dat>Fireball</a></p> <img src=ek_Bs200400p050400d000400Id150075000.png alt="bandas for Fireball"> </th>
-   <th><p>Quamtum espresso</p> <img src=ek0_B.pbe-n-rrkjus_psl.1.0.0.UPF.png alt=bandas for Quamtum espresso"> </th>
+    <th style="width:50%; text-align:center; vertical-align:top">
+      <p><a href=ek_Bs200400p070400d000400Id100050000.dat>Fireball</a></p>
+      <img src=ek_Bs200400p070400d000400Id100050000.png width="400" height="600" alt="bands from Fireball">
+    </th>
+    <th style="width:50%; text-align:center; vertical-align:top">
+      <p><a href=ek0_B.pbe-n-rrkjus_psl.1.0.0.UPF.dat>Quantum ESPRESSO</a></p>
+      <img src=ek0_B.pbe-n-rrkjus_psl.1.0.0.UPF.png width="400" height="600" alt="bands from Quantum ESPRESSO">
+    </th>
   </tr>
 </table>
 
 <hr />
 <p>
-The cut off radio of the orbitals in Fireball are   rs = 4.0 (bohr), rp = 4.0 (bohr), rd = 4.0 (bohr), and was generate like  qs = 2.0,  qp = 0.5,  qd = 0.0, .
-  The orbital d had been generated from the ion with charge  qs = 1.5, qp = 0.75, qd = 1.5. 
+The cut off radio of the orbitals in Fireball are rs = 4.00 (bohr), rp = 4.00 (bohr), rd = 4.00 (bohr), and was generate like qs = 2.00, qp = 0.70, qd = 0.00. The d orbital is generated in the ion with qs = 1.00, qp = 0.50, qd = 0.00.
 </p>
 
-<img src="wf.png" alt="wf.png"> 
+<img src="wf.png" alt="wf.png">
 
-   
 <hr />
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -51,77 +51,87 @@ The cut off radio of the orbitals in Fireball are   rs = 4.0 (bohr), rp = 4.0 (b
     <th>Crystal structure</th>
     <th>Lattice parameter (&#8491;) </th>
     <th>Bulk modulus (GPa)</th>
+    <th>RMS vs QE (meV/atom)</th>
   </tr>
   <tr>
-    <td><a href=B_LDA_WL_00.tar.gz>Bs190550p100550d000350</a></td>
+    <td><a href=B_LDA_Lowdin_00.tar.gz>Bs090500p000500</a></td>
+    <td>LDA</td>
+    <td>L&ouml;wdin</td>
+    <td>fcc</td>
+    <td>2.854</td>
+    <td>257</td>
+    <td>15.29</td>
+  </tr>
+  <tr>
+    <td><a href=B_LDA_Weighted_Lowdin_00.tar.gz>Bs200400p070400d000400Id100050000</a></td>
     <td>LDA</td>
     <td>Weighted L&ouml;wdin</td>
     <td>fcc</td>
-    <td>2.875</td>
-    <td>261</td>
+    <td>2.877</td>
+    <td>276</td>
+    <td>9.71</td>
   </tr>
-   <tr>
-    <td><a href=B_LDA_Lowdin_00.tar.gz>Bs100600p000600</a></td>
+  <tr>
+    <td><a href=B_LDA_Mulliken_dipole_00.tar.gz>Bs200400p070400d000400Id100050000</a></td>
     <td>LDA</td>
-    <td>L&ouml;wdin</td>
+    <td>Mulliken dipole</td>
     <td>fcc</td>
     <td>2.871</td>
-    <td>292</td>
+    <td>276</td>
+    <td>4.83</td>
   </tr>
- <tr>
-    <td><a href=B_LDA_Mulliken_00.tar.gz>Bs200400p070400d000400Id100050000</a></td>
+  <tr>
+    <td><a href=B_LDA_Stationary_charges_00.tar.gz>Bs200400p070400d000400Id100050000</a></td>
     <td>LDA</td>
-    <td>Mulliken dipole</td>
+    <td>Stationary charges</td>
     <td>fcc</td>
     <td>2.869</td>
-    <td>258</td>
+    <td>279</td>
+    <td>5.00</td>
   </tr>
- <tr>
-    <td><a href=B_GGA_WL_00.tar.gz>Bs200400p050400d000400Id150075000</a></td>
-    <td>GGA</td>
-    <td>Weighted L&ouml;wdin</td>
-    <td>fcc</td>
-    <td>2.866</td>
-    <td>265</td>
-  </tr>
- <tr>
-    <td><a href=B_GGA_WL_00.tar.gz>Bs090500p000500</a></td>
-    <td>GGA</td>
+  <tr>
+    <td><a href=B_PBE_Lowdin_00.tar.gz>Bs175375p085375d000375Id100050000</a></td>
+    <td>PBE</td>
     <td>L&ouml;wdin</td>
     <td>fcc</td>
-    <td>2.866</td>
-    <td>277</td>
+    <td>2.873</td>
+    <td>249</td>
+    <td>5.57</td>
   </tr>
- <tr>
-    <td><a href=B_GGA_Mulliken_00.tar.gz>Bs200400p050400d000400Id150075000</a></td>
-    <td>GGA</td>
+  <tr>
+    <td><a href=B_PBE_Weighted_Lowdin_00.tar.gz>Bs175350p085350d000350Id100050000</a></td>
+    <td>PBE</td>
+    <td>Weighted L&ouml;wdin</td>
+    <td>fcc</td>
+    <td>2.883</td>
+    <td>266</td>
+    <td>8.72</td>
+  </tr>
+  <tr>
+    <td><a href=B_PBE_Mulliken_dipole_00.tar.gz>Bs175350p100350d000350Id100050000</a></td>
+    <td>PBE</td>
     <td>Mulliken dipole</td>
     <td>fcc</td>
-    <td>2.865</td>
-    <td>272</td>
+    <td>2.878</td>
+    <td>258</td>
+    <td>8.34</td>
   </tr>
-
-
-
+  <tr>
+    <td><a href=B_PBE_Stationary_charges_00.tar.gz>Bs175350p050350d000350Id050025000</a></td>
+    <td>PBE</td>
+    <td>Stationary charges</td>
+    <td>fcc</td>
+    <td>2.875</td>
+    <td>304</td>
+    <td>6.38</td>
+  </tr>
 </table>
-     
+<p>All bases are calculated with fireballpy. The RMS is the root-mean-square difference between the
+Fireball and Quantum ESPRESSO E(a) curves, each referred to its own minimum, over the 21 lattice
+parameters; it is the criterion used to choose each basis. Quantum ESPRESSO: a<sub>0</sub> = 2.870 &#8491;,
+B<sub>0</sub> = 271.3 GPa. Each tarball contains a README with the exact commands.</p>
+
 <hr />
-<p> The LDA calculation is done with the <a href=005_B_LDA/ncpp.ini> ncpp file </a> to obtain  <a href=005_B_LDA/005.pp>005.pp</a> pseudopotential :
-<table style="width:100%">
-  <tr>
-    <th><img src=005_B_LDA/xv.ncpp.pspot_s.png alt=ncpp.psot> </th>
-    <th><img src=005_B_LDA/xv.ncpp.lder_sd.png alt=ncpp.psot> </th>
-  </tr>
-</table>
-
-
-<p> The GGA calculation is done with the <a href=005_B_GGA/ncpp.ini> ncpp file </a> to obtain  <a href=005_B_LDA/005.pp>005.pp</a> pseudopotential :
-<table style="width:100%">
-  <tr>
-    <th><img src=005_B_GGA/xv.ncpp.pspot_s.png alt=ncpp.psot> </th>
-    <th><img src=005_B_GGA/xv.ncpp.lder_sd.png alt=ncpp.psot> </th>
-  </tr>
-</table>
 
 <p> The PBE calculation is done with the <a href=005_B_PBE/ncpp.ini> ncpp file </a> to obtain  <a href=005_B_PBE/005.pp>005.pp</a> pseudopotential :
 <table style="width:100%">
@@ -131,6 +141,15 @@ The cut off radio of the orbitals in Fireball are   rs = 4.0 (bohr), rp = 4.0 (b
   </tr>
 </table>
 
+<p> The LDA calculation is done with the <a href=005_B_LDA/ncpp.ini> ncpp file </a> to obtain  <a href=005_B_LDA/005.pp>005.pp</a> pseudopotential :
+<table style="width:100%">
+  <tr>
+    <th><img src=005_B_LDA/xv.ncpp.pspot_s.png alt=ncpp.psot> </th>
+    <th><img src=005_B_LDA/xv.ncpp.lder_sd.png alt=ncpp.psot> </th>
+  </tr>
+</table>
+
+<p> A BLYP pseudopotential is also available for legacy use, with no basis published: <a href=005_B_GGA/ncpp.ini>ncpp file</a>, <a href=005_B_GGA/005.pp>005.pp</a>.</p>
+
 </body>
-</html>  
-  
+</html>

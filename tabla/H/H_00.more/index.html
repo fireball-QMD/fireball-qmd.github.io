@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>H PBE s mix 0.85</title>
+</head>
+<body>
+
+<h2>H</h2>
+<p><b> Functional :</b> PBE Perdew/Burke/Ernzerhof (1996)</p>
+<p> One s orbital, cut-off radius rs = 4.00 (bohr), mixed with the ionic state
+(mix 0.85; the ion pseudopotential 001++.pp has Z val = 3). Calculated with fireballpy
+(61dcdb4). The tarball <a href=../H_00.tar.gz>H_00.tar.gz</a> contains a README with the exact commands.</p>
+
+<p> Validation with the H<sub>2</sub> molecule: energy versus H&ndash;H distance, relative to its minimum
+(<a href=h2_pbe.dat>data</a>).</p>
+<img src="h2.png" alt="h2.png">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <table class="w3-table w3-striped w3-border">
+  <tr><th>Projection method</th><th>d<sub>0</sub> (&#8491;)</th><th>&omega; (cm<sup>-1</sup>)</th></tr>
+  <tr><td>lowdin</td><td>0.7396</td><td>4909</td></tr>
+  <tr><td>weighted lowdin</td><td>0.7396</td><td>4909</td></tr>
+  <tr><td>mulliken dipole</td><td>0.7396</td><td>4909</td></tr>
+  <tr><td>stationary charges</td><td>0.7396</td><td>4909</td></tr>
+  <tr><td>Experiment</td><td>0.741</td><td>4401</td></tr>
+</table>
+<p>In H<sub>2</sub> there is no charge transfer, so the four projection methods give the same result.</p>
+
+<hr />
+
+<p> The hydrogen pseudopotential is trivial (all tabulated values are zero) and does not depend on the functional,
+so there is no ncpp file nor control plots. The ion pseudopotential <code>001++.pp</code> only changes Z val to 3.</p>
+<p> PBE: <a href=001_H_PBE/001.pp>001.pp</a>, <a href=001_H_PBE/001++.pp>001++.pp</a></p>
+<p> LDA: <a href=001_H_LDA/001.pp>001.pp</a>, <a href=001_H_LDA/001++.pp>001++.pp</a></p>
+<p> A BLYP pseudopotential is also available for legacy use: <a href=001_H_GGA/001.pp>001.pp</a>, <a href=001_H_GGA/001++.pp>001++.pp</a>.</p>
+
+</body>
+</html>

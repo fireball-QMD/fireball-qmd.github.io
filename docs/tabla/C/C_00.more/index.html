@@ -1,43 +1,43 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-<title>C LDA Mulliken Cs200600p030600d000600ionPP31080</title>
+<title>C LDA Lowdin Cs190500p043500d000500ionPP31000</title>
 </head>
 <body>
 
 <h2>C</h2>
 <p><b> Functional :</b> LDA Ceperley/Alder Perdew/Zunger (1980)</p>
-<p> <b> Projection : </b>Mulliken dipole</p>
+<p> <b> Projection : </b>L&ouml;wdin</p>
 
-   
-
-<p> Calculation the <b> bulk modulus</b> obtained by fitting to the Murnaghan equation.
-The energy is plotted relative to the minimum energy for each case,<b>  -153.51 eV/atom </b> in Fireball and <b>  -162.512 eV/atom </b>  for Quantum espresso using the pseudopotentials <a href="https://www.quantum-espresso.org/pseudopotentials"> C.pbe-n-rrkjus_psl.0.1.UPF </a>. 
-a<sub>0</sub> and B<sub>0</sub> are the equilibrium lattice constant and bulk modulus obtained by fitting to the Murnaghan equation of state. 
+<p> Calculation the <b> bulk modulus</b> obtained by fitting to the Birch&ndash;Murnaghan equation.
+The energy is plotted relative to the minimum energy for each case,<b> -153.660 eV/atom </b> in Fireball and <b> -162.512 eV/atom </b> for Quantum espresso using the pseudopotentials <a href="https://www.quantum-espresso.org/pseudopotentials"> C.pbe-n-rrkjus_psl.0.1.UPF </a>.
+a<sub>0</sub> and B<sub>0</sub> are the equilibrium lattice constant and bulk modulus obtained by fitting to the Birch&ndash;Murnaghan equation of state.
 </p>
-<img src="bulk.png" alt="bulk.png"> 
+<img src="bulk.png" alt="bulk.png">
 <p>
-     
-
-Calculation the band dispersion for the <b> dia </b> structure with the lattice constant of 4.5 &#8491; 
+Calculation the band dispersion for the <b> dia </b> structure with the lattice constant of 3.568 &#8491;
 </p>
 
 <table style="width:100%">
   <tr>
-    <th><p><a href=ek_Cs200600p030600d000600ionPP31080.dat>Fireball</a></p> <img src=ek_Cs200600p030600d000600ionPP31080.png alt="bandas for Fireball"> </th>
-   <th><p>Quamtum espresso</p> <img src=ek0_C.pbe-n-rrkjus_psl.0.1.UPF.png alt=bandas for Quamtum espresso"> </th>
+    <th style="width:50%; text-align:center; vertical-align:top">
+      <p><a href=ek_Cs190500p043500d000500ionPP31000.dat>Fireball</a></p>
+      <img src=ek_Cs190500p043500d000500ionPP31000.png width="400" height="600" alt="bands from Fireball">
+    </th>
+    <th style="width:50%; text-align:center; vertical-align:top">
+      <p><a href=ek0_C.pbe-n-rrkjus_psl.0.1.UPF.dat>Quantum ESPRESSO</a></p>
+      <img src=ek0_C.pbe-n-rrkjus_psl.0.1.UPF.png width="400" height="600" alt="bands from Quantum ESPRESSO">
+    </th>
   </tr>
 </table>
 
 <hr />
 <p>
-The cut off radio of the orbitals in Fireball are   rs = 6.0 (bohr), rp = 6.0 (bohr), rd = 6.0 (bohr), and was generate like  qs = 2.0,  qp = 0.3,  qd = 0.0, .
-   
+The cut off radio of the orbitals in Fireball are rs = 5.00 (bohr), rp = 5.00 (bohr), rd = 5.00 (bohr), and was generate like qs = 1.90, qp = 0.43, qd = 0.00. The d orbital is generated with an ion pseudopotential of Z val = 10.00 (ionPP3).
 </p>
 
-<img src="wf.png" alt="wf.png"> 
+<img src="wf.png" alt="wf.png">
 
-   
 <hr />
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -51,77 +51,87 @@ The cut off radio of the orbitals in Fireball are   rs = 6.0 (bohr), rp = 6.0 (b
     <th>Crystal structure</th>
     <th>Lattice parameter (&#8491;) </th>
     <th>Bulk modulus (GPa)</th>
+    <th>RMS vs QE (meV/atom)</th>
   </tr>
   <tr>
-    <td><a href=C_LDA_WL_00.tar.gz>Cs200600p030600d000600ionPP31060</a></td>
-    <td>LDA</td>
-    <td>Weighted L&ouml;wdin</td>
-    <td>dia</td>
-    <td>3.570</td>
-    <td>443</td>
-  </tr>
-   <tr>
-    <td><a href=C_LDA_Lowdin_00.tar.gz>Cs200600p030600d000600ionPP3920</a></td>
+    <td><a href=C_LDA_Lowdin_00.tar.gz>Cs190500p043500d000500ionPP31000</a></td>
     <td>LDA</td>
     <td>L&ouml;wdin</td>
     <td>dia</td>
-    <td>3.570</td>
-    <td>443</td>
+    <td>3.568</td>
+    <td>437</td>
+    <td>1.59</td>
   </tr>
- <tr>
-    <td><a href=C_LDA_Mulliken_00.tar.gz>Cs200600p030600d000600ionPP31080</a></td>
+  <tr>
+    <td><a href=C_LDA_Weighted_Lowdin_00.tar.gz>Cs200500p035500d000500ionPP31000</a></td>
+    <td>LDA</td>
+    <td>Weighted L&ouml;wdin</td>
+    <td>dia</td>
+    <td>3.567</td>
+    <td>433</td>
+    <td>1.61</td>
+  </tr>
+  <tr>
+    <td><a href=C_LDA_Mulliken_dipole_00.tar.gz>Cs170500p060500d000500ionPP31400</a></td>
     <td>LDA</td>
     <td>Mulliken dipole</td>
     <td>dia</td>
-    <td>3.570</td>
-    <td>441</td>
+    <td>3.567</td>
+    <td>440</td>
+    <td>1.60</td>
   </tr>
- <tr>
-    <td><a href=C_GGA_WL_00.tar.gz>Cs200600p020600d000600ionPP3740</a></td>
-    <td>GGA</td>
-    <td>Weighted L&ouml;wdin</td>
+  <tr>
+    <td><a href=C_LDA_Stationary_charges_00.tar.gz>Cs200500p035500d000500ionPP3800</a></td>
+    <td>LDA</td>
+    <td>Stationary charges</td>
     <td>dia</td>
-    <td>3.569</td>
-    <td>453</td>
+    <td>3.566</td>
+    <td>431</td>
+    <td>2.60</td>
   </tr>
- <tr>
-    <td><a href=C_GGA_WL_00.tar.gz>Cs080600p130600</a></td>
-    <td>GGA</td>
+  <tr>
+    <td><a href=C_PBE_Lowdin_00.tar.gz>Cs200500p037500d000500ionPP3900</a></td>
+    <td>PBE</td>
     <td>L&ouml;wdin</td>
     <td>dia</td>
-    <td>3.569</td>
-    <td>452</td>
+    <td>3.566</td>
+    <td>437</td>
+    <td>1.78</td>
   </tr>
- <tr>
-    <td><a href=C_GGA_Mulliken_00.tar.gz>Cs200600p020600d000600ionPP3700</a></td>
-    <td>GGA</td>
+  <tr>
+    <td><a href=C_PBE_Weighted_Lowdin_00.tar.gz>Cs200500p040500d000500ionPP31100</a></td>
+    <td>PBE</td>
+    <td>Weighted L&ouml;wdin</td>
+    <td>dia</td>
+    <td>3.567</td>
+    <td>435</td>
+    <td>1.69</td>
+  </tr>
+  <tr>
+    <td><a href=C_PBE_Mulliken_dipole_00.tar.gz>Cs200500p035500d000500ionPP3800</a></td>
+    <td>PBE</td>
     <td>Mulliken dipole</td>
     <td>dia</td>
-    <td>3.570</td>
-    <td>447</td>
+    <td>3.567</td>
+    <td>439</td>
+    <td>1.62</td>
   </tr>
-
-
-
+  <tr>
+    <td><a href=C_PBE_Stationary_charges_00.tar.gz>Cs200500p042500d000500ionPP3900</a></td>
+    <td>PBE</td>
+    <td>Stationary charges</td>
+    <td>dia</td>
+    <td>3.567</td>
+    <td>426</td>
+    <td>2.23</td>
+  </tr>
 </table>
-     
+<p>All bases are calculated with fireballpy. The RMS is the root-mean-square difference between the
+Fireball and Quantum ESPRESSO E(a) curves, each referred to its own minimum, over the 21 lattice
+parameters; it is the criterion used to choose each basis. Quantum ESPRESSO: a<sub>0</sub> = 3.569 &#8491;,
+B<sub>0</sub> = 434.1 GPa. Each tarball contains a README with the exact commands.</p>
+
 <hr />
-<p> The LDA calculation is done with the <a href=006_C_LDA/ncpp.ini> ncpp file </a> to obtain  <a href=006_C_LDA/006.pp>006.pp</a> pseudopotential :
-<table style="width:100%">
-  <tr>
-    <th><img src=006_C_LDA/xv.ncpp.pspot_s.png alt=ncpp.psot> </th>
-    <th><img src=006_C_LDA/xv.ncpp.lder_sd.png alt=ncpp.psot> </th>
-  </tr>
-</table>
-
-
-<p> The GGA calculation is done with the <a href=006_C_GGA/ncpp.ini> ncpp file </a> to obtain  <a href=006_C_LDA/006.pp>006.pp</a> pseudopotential :
-<table style="width:100%">
-  <tr>
-    <th><img src=006_C_GGA/xv.ncpp.pspot_s.png alt=ncpp.psot> </th>
-    <th><img src=006_C_GGA/xv.ncpp.lder_sd.png alt=ncpp.psot> </th>
-  </tr>
-</table>
 
 <p> The PBE calculation is done with the <a href=006_C_PBE/ncpp.ini> ncpp file </a> to obtain  <a href=006_C_PBE/006.pp>006.pp</a> pseudopotential :
 <table style="width:100%">
@@ -131,6 +141,15 @@ The cut off radio of the orbitals in Fireball are   rs = 6.0 (bohr), rp = 6.0 (b
   </tr>
 </table>
 
+<p> The LDA calculation is done with the <a href=006_C_LDA/ncpp.ini> ncpp file </a> to obtain  <a href=006_C_LDA/006.pp>006.pp</a> pseudopotential :
+<table style="width:100%">
+  <tr>
+    <th><img src=006_C_LDA/xv.ncpp.pspot_s.png alt=ncpp.psot> </th>
+    <th><img src=006_C_LDA/xv.ncpp.lder_sd.png alt=ncpp.psot> </th>
+  </tr>
+</table>
+
+<p> A BLYP pseudopotential is also available for legacy use, with no basis published: <a href=006_C_GGA/ncpp.ini>ncpp file</a>, <a href=006_C_GGA/006.pp>006.pp</a>.</p>
+
 </body>
-</html>  
-  
+</html>

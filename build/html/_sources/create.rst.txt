@@ -22,7 +22,7 @@ We download the wave functions and the pseudopotentials.
 
 .. code-block:: bash
 
-  wget https://fireball-qmd.github.io/Si/Si_01.tar.gz
+  wget https://fireball-qmd.github.io/tabla/Si/Si_01.tar.gz
   
   tar -xvf Si_01.tar.gz 
   
